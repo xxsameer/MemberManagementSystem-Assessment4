@@ -1,0 +1,11 @@
+type,id,first,last,baseFee,month,year,achieved,rating,trainerFee
+REGULAR,M001,Nishan,Kharal,60,7,2025,TRUE,4,0
+TRAINER,M002,Asha,Gurung,70,7,2025,FALSE,2,20
+REGULAR,M003,Ravi,Sharma,55,7,2025,TRUE,5,0
+TRAINER,M004,Sneha,Thapa,80,7,2025,TRUE,4,25
+REGULAR,M005,Bibek,Adhikari,50,7,2025,FALSE,3,0
+REGULAR,M006,Sameer,Gurung,65,7,2025,TRUE,5,0
+TRAINER,M007,Samip,Thapa,75,7,2025,TRUE,3,15
+REGULAR,M008,Sushant,Pandit,58,7,2025,FALSE,2,0
+TRAINER,M009,Roshan,Gurung,90,7,2025,TRUE,5,30
+REGULAR,M010,Ayush,Ranjit,62,7,2025,TRUE,4,0
